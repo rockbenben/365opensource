@@ -65,6 +65,7 @@
 | 047 | [啊呜噜啵！绘本系列](https://github.com/rockbenben/awulubo) · [Demo](https://awulubo.newzone.top/) | 网页工具 | 给 3-5 岁孩子自己翻、自己喂的中文互动绘本，五册：喂它苹果小鱼星星就变色，它生病你盖被喂水，它闹脾气你陪它一起呼气；不识字也能玩，大人只管念旁白；宽屏摊成真的跨页，手机上单页翻，还能按 A4 双面打印、骑马钉装成真书；单文件、不注册、不上传 |
 | 048 | [StashBay](https://github.com/rockbenben/stashbay) · [下载](https://github.com/rockbenben/stashbay/releases) | 桌面工具 | 跨窗口倒腾文件不用再并排开两个窗口：选中文件按 Win+Alt+S 就入箱，拖住底部把手一次把整箱拖进目标窗口，送完架空自动淡出；覆盖前先查占用、按内容寻址留快照，改错了能一键撤销，Git 切分支、网络盘、大文件与长路径都认；内置运行时解压即用，18 门语言，全程本地不联网 |
 | 049 | [EventPrep](https://github.com/rockbenben/event-prep) · [Demo](https://event.newzone.top/) | 网页工具 | 到了会场门口不用再翻长图海报和 PDF 日程：一场一张卡片按天排好，讲者背景和术语点开就看，按你的角色推荐该听哪几场并标出时间冲突，行前清单在手机里离线打勾；日程从公开资料整理，全程本地不上传 |
+| 050 | [人生 IF 线](https://github.com/rockbenben/if-lines) · [Demo](https://if.newzone.top/) | 游戏 | 不用亲身踩坑，先代入别人的处境试走一遍：35 个经验包、102 个开局、301 个配有情境插图的场景，覆盖升学、求职、跨城通勤与家庭照护；对照不同走法、在流向画布回看每步出处，走完带走一份经验包记录，纯静态运行不用注册 |
 
 ## 项目范围
 
