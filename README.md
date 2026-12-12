@@ -66,6 +66,7 @@
 | 048 | [StashBay](https://github.com/rockbenben/stashbay) · [下载](https://github.com/rockbenben/stashbay/releases) | 桌面工具 | 跨窗口倒腾文件不用再并排开两个窗口：选中文件按 Win+Alt+S 就入箱，拖住底部把手一次把整箱拖进目标窗口，送完架空自动淡出；覆盖前先查占用、按内容寻址留快照，改错了能一键撤销，Git 切分支、网络盘、大文件与长路径都认；内置运行时解压即用，18 门语言，全程本地不联网 |
 | 049 | [EventPrep](https://github.com/rockbenben/event-prep) · [Demo](https://event.newzone.top/) | 网页工具 | 到了会场门口不用再翻长图海报和 PDF 日程：一场一张卡片按天排好，讲者背景和术语点开就看，按你的角色推荐该听哪几场并标出时间冲突，行前清单在手机里离线打勾；日程从公开资料整理，全程本地不上传 |
 | 050 | [人生 IF 线](https://github.com/rockbenben/if-lines) · [Demo](https://if.newzone.top/) | 游戏 | 不用亲身踩坑，先代入别人的处境试走一遍：35 个经验包、102 个开局、301 个配有情境插图的场景，覆盖升学、求职、跨城通勤与家庭照护；对照不同走法、在流向画布回看每步出处，走完带走一份经验包记录，纯静态运行不用注册 |
+| 051 | [minday](https://github.com/rockbenben/minday) | 网页工具 | 随手写一句，AI 拆成待办与记忆，该回头看的会自己递上来：不用建项目、不挑标签，纯吐槽静默归档不硬造任务；晨间定调、晚间捡漏按点出简报，卡片上完成 / 推迟 / 放弃 5 秒内可撤销；单 Docker 容器自托管，数据只在自己的 app.db，不经中转、无遥测 |
 
 ## 项目范围
 
