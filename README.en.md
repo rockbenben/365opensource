@@ -6,7 +6,7 @@
 
 **[All 53 projects](#all-projects)** · [Latest releases](#latest-releases) · [How to participate](#how-to-participate)
 
-[Browse screenshots](https://365.aishort.top/?lang=en) · [Request a tool for free](https://365.aishort.top/submit?lang=en) · [Sponsor](https://365.aishort.top/submit?mode=support&lang=en)
+[Browse screenshots](https://365.aishort.top/?lang=en) · [Request a tool for free](https://365.aishort.top/submit?lang=en) · [Sponsor](https://365.aishort.top/sponsor?lang=en)
 
 ## Featured projects
 
@@ -61,22 +61,20 @@ Download batches of files using your current browser session.
 
 ### Submit for free
 
-Open the [request form](https://365.aishort.top/submit?lang=en) and choose **Submit for free**. Describe the tool you need and the problem it would solve, then select **Submit**. No account is required. Approved requests appear in the [project list](https://365.aishort.top/?lang=en).
+[Request a tool](https://365.aishort.top/submit?lang=en) and describe the problem you want to solve. No account is required. After review, you can track progress in the [project list](https://365.aishort.top/?lang=en).
 
 ### Sponsor
 
-Open the [sponsorship page](https://365.aishort.top/submit?mode=support&lang=en) and scan the payment code with WeChat. Give any amount. No request is required.
+If you like the plan, [scan the QR code to sponsor it](https://365.aishort.top/sponsor?lang=en). Any amount is welcome.
 
 **Benefits for sponsorships of ¥100 or more**
 
-- Your request gets priority development. Higher amounts get higher priority. There is no guaranteed delivery date.
+- Get priority for your request. Higher amounts get higher priority.
 - Join the sponsors’ WeChat group to discuss development directly with me.
 - Get credit in the project README.
-- Join the project’s GitHub contributor list. Eligible contributions appear on your profile’s contribution graph.
+- Join the project’s GitHub contributor list.
 
-If you have a request, enter its **name** in the **payment note**, then complete the form and select **Submit**. Payment alone won’t submit your request.
-
-Save a screenshot of your payment. For ¥100 or more, scan the contact code to add me on WeChat with “365 sponsor” in the friend request. Send your payment screenshot and any request details so I can verify the payment and arrange your benefits.
+After sponsoring, add me on WeChat with “365 sponsor” in the friend request. We can discuss the details there.
 
 If you can’t use WeChat Pay, contact [@rockbenben](https://github.com/rockbenben).
 
