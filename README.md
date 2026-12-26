@@ -8,9 +8,9 @@
 
 ## 这是什么
 
-365 开源计划是一个 AI 原生开发实验——用 AI 大幅压缩开发时间，在一年内产出 300+ 个实用的开源工具。
+我用 AI 辅助开发，把大家提交的需求做成实用工具。所有项目都开源，任何人都可以免费使用。
 
-所有项目完全开源，所有人都可以免费使用。
+[浏览项目](https://365.aishort.top/) · [提交需求](https://365.aishort.top/submit) · [赞助权益](#如何参与)
 
 ## 已完成项目
 
@@ -53,7 +53,7 @@
 | 035 | [办事师爷](https://github.com/rockbenben/shiye) | 桌面工具 | 随手记一句话，AI 拆成带时间的任务并到点提醒；网页 / 桌面 / 安卓 / 命令行四个壳，数据全在本机 |
 | 036 | [书斋](https://github.com/rockbenben/shuzhai) | 桌面工具 | 你的文件夹就是你的书斋：上千个 txt 扫成带封面的书架，自动切目录、记到章内第几段，读完打个分 |
 | 037 | [SceneAnchor](https://github.com/rockbenben/scene-anchor) | 其他 | 给 OBS 32 的场景列表加文件夹树，树存进场景集合本身，复制改名都不丢；配颜色标签与实时搜索 |
-| 038 | [Free LLM Intel](https://github.com/rockbenben/free-llm-intel) · [Demo](https://free-llm-intel.aishort.top) | 自动化 | 62 家大模型厂商免费额度每日自动巡检：仅页面变化才触发 AI 核查、更新须附页面原文证据、自动开 PR；含免费模型总表、白嫖攻略与厂商博客动态订阅 |
+| 038 | [Free LLM Intel](https://github.com/rockbenben/free-llm-intel) · [Demo](https://free-llm-intel.aishort.top) | 自动化 | 查阅有官方来源的免费模型额度与限时活动，或[订阅厂商中文全文 RSS](https://free-llm-intel.aishort.top/feeds/llm-news-all.xml)。 |
 | 039 | [手写文稿生成器](https://github.com/rockbenben/text2handwriting) · [Demo](https://shouxie.newzone.top) | 网页工具 | 把文本排成「像人写的」手稿：字号、基线、墨迹全伪随机扰动，记种子可复现；6 种纸 + 自拍空白作业纸，笔迹做成字体就能用你自己的字，导出 PNG / ZIP / PDF 最高约 435 DPI，全程本地不上传 |
 | 040 | [AI 小伙伴](https://github.com/rockbenben/kids-ai) · [APK](https://github.com/rockbenben/365opensource/releases) | 移动端 App | 面向儿童的 Android 原生语音聊天，分段式 ASR → LLM → TTS 管线；端侧 VAD 加语义完整性判定等孩子说完再开口、宁可多等不到一秒，支持随时插话打断；默认离线识别 |
 | 041 | [rclone-deck](https://github.com/rockbenben/rclone-deck) · [下载](https://github.com/rockbenben/rclone-deck/releases) | 桌面工具 | 给 rclone 套的 Windows 图形面板：把本地和 R2 / S3 配成一张卡，「看差异」先看再动；两边都有却不是同一份的单独列一列、说清哪边新，删除前一定先复述这一趟的方向和范围 |
@@ -67,6 +67,8 @@
 | 049 | [EventPrep](https://github.com/rockbenben/event-prep) · [Demo](https://event.newzone.top/) | 网页工具 | 到了会场门口不用再翻长图海报和 PDF 日程：一场一张卡片按天排好，讲者背景和术语点开就看，按你的角色推荐该听哪几场并标出时间冲突，行前清单在手机里离线打勾；日程从公开资料整理，全程本地不上传 |
 | 050 | [人生 IF 线](https://github.com/rockbenben/if-lines) · [Demo](https://if.newzone.top/) | 游戏 | 不用亲身踩坑，先代入别人的处境试走一遍：35 个经验包、102 个开局、301 个配有情境插图的场景，覆盖升学、求职、跨城通勤与家庭照护；对照不同走法、在流向画布回看每步出处，走完带走一份经验包记录，纯静态运行不用注册 |
 | 051 | [minday](https://github.com/rockbenben/minday) | 网页工具 | 随手写一句，AI 拆成待办与记忆，该回头看的会自己递上来：不用建项目、不挑标签，纯吐槽静默归档不硬造任务；晨间定调、晚间捡漏按点出简报，卡片上完成 / 推迟 / 放弃 5 秒内可撤销；单 Docker 容器自托管，数据只在自己的 app.db，不经中转、无遥测 |
+| 052 | [RubricDesk](https://github.com/rockbenben/rubric-desk) | 桌面工具 | 把工单分诊、字幕质检等判断标准保存为模板。先试评几条，再批量打标签、评分，逐项复核并导出 Excel。 |
+| 053 | [离线三维相册](https://github.com/rockbenben/3d-photo-archive) · [下载离线版](https://github.com/rockbenben/3d-photo-archive/releases/latest/download/3d-photo-archive-offline.zip) | 网页工具 | 在老照片上标注物件，写下它们的故事。在示例客厅里切换年代，从同一视角对比布置的变化。离线原型已暂停开发，导入照片不会自动生成三维模型。 |
 
 ## 项目范围
 
@@ -78,31 +80,28 @@
 
 ## 如何参与
 
-### 提交需求（免费）
+### 免费提交
 
-👉 [点击提交需求](https://365.aishort.top/submit)
+打开[需求表单](https://365.aishort.top/submit)，选择「免费提交」，写下你需要的工具和想解决的问题，点击「提交需求」即可。无需登录，审核通过后可在[项目列表](https://365.aishort.top/)查看。
 
-任何人都可以提交需求，不需要登录。做出来的项目完全开源，所有人都能用。
+### 赞助
 
-### 赞助优先
+打开[赞助页面](https://365.aishort.top/submit?mode=support)，用微信扫码付款。金额自定，无需提交需求。
 
-赞助可以让你的需求插队，优先进入开发。在[提交页面](https://365.aishort.top/submit)勾选赞助即可看到金额与付款方式。
+**赞助满 100 元可享以下权益**
 
-赞助者权益：
+- 优先开发你的需求，赞助金额越高越优先。
+- 加入赞助者微信群，直接沟通开发细节。
+- 在对应项目的 README 中署名。
+- 列入项目的 GitHub 贡献者名单。符合统计条件的贡献会显示在个人贡献热力图上。
 
-- 🔥 **优先开发**：金额越高，优先级越高
-- 💬 **专属社群**：加入赞助者微信群，开发窗口期内直接沟通
-- 📛 **项目署名**：你的名字出现在对应项目 README 的赞助者栏
-- 🟢 **GitHub 贡献**：加入 Contributors 列表，点亮你的 GitHub 贡献热力图
+如有需求，请在**付款备注**中填写**需求名称**，并在表单中点击「提交需求」。扫码付款不会自动提交需求。
 
-> 即使你不是开发者，也可以通过赞助开源项目在 GitHub 上留下自己的足迹。
+请保存付款截图。赞助满 100 元后，扫描页面上的微信二维码添加好友，在好友申请中备注「365赞助」。通过后发送付款截图，如有需求请一并说明，方便我核对并安排权益。
 
 ### 开发规则
 
-- 每个项目投入时间控制在 **24 小时**以内
-- 赞助项目在窗口期内可直接沟通调整需求
-- 超出窗口期后进入社区维护状态，欢迎 PR
-- 不承诺长期维护，但会保持代码可用
+项目从**开始开发**起 24 小时内交付。提交、审核和排队时间不计入这 24 小时。交付后由社区参与维护，欢迎提交 PR。我会尽量保持代码可用，但不承诺长期维护。
 
 ## 交付标准
 

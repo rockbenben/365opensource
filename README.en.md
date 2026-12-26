@@ -6,11 +6,11 @@
 
 [Discord](https://discord.gg/PZTQfJ4GjX) · [Telegram Channel](https://t.me/aishortlabs) (releases) · [Telegram Group](https://t.me/aishort_top) (chat)
 
-## What is This
+## About the plan
 
-The 365 Open Source Plan is an AI-native development experiment — using AI to dramatically compress development time and ship 300+ practical open source tools in a single year.
+I use AI to turn community requests into practical tools. Every project is open source and free to use.
 
-All projects are fully open source and free for everyone to use.
+[Browse projects](https://365.aishort.top/?lang=en) · [Submit a request](https://365.aishort.top/submit?lang=en) · [Sponsor benefits](#how-to-participate)
 
 ## Completed Projects
 
@@ -53,7 +53,7 @@ All projects are fully open source and free for everyone to use.
 | 035 | [Shiye](https://github.com/rockbenben/shiye) | Desktop Tool | Jot one line, AI splits it into dated tasks and reminds you; web, desktop, Android and CLI shells, all data local |
 | 036 | [Shuzhai](https://github.com/rockbenben/shuzhai) | Desktop Tool | Your folder is your library: thousands of txt files become a cover-lined shelf with auto chapters and paragraph-level progress |
 | 037 | [SceneAnchor](https://github.com/rockbenben/scene-anchor) | Other | Folder tree for the OBS 32 scene list, stored inside the scene collection itself, so copies and renames never lose it |
-| 038 | [Free LLM Intel](https://github.com/rockbenben/free-llm-intel) · [Demo](https://free-llm-intel.aishort.top) | Automation | Daily auto-crawl of free API quotas across 62 LLM vendors — AI review fires only when pages change, updates require verbatim page evidence and land as auto PRs; with free-model tables and vendor blog feeds |
+| 038 | [Free LLM Intel](https://github.com/rockbenben/free-llm-intel) · [Demo](https://free-llm-intel.aishort.top) | Automation | Check source-backed free model quotas and trials, or subscribe to [full-text vendor news](https://free-llm-intel.aishort.top/feeds/llm-news-all.en.xml). |
 | 039 | [Text2Handwriting](https://github.com/rockbenben/text2handwriting) · [Demo](https://shouxie.newzone.top) | Web Tool | Turn plain text into handwriting that looks human — seeded randomness in font size, baseline and ink makes every run different and reproducible; 6 paper styles plus your own scanned sheet, turn your own handwriting into a font, export PNG / ZIP / PDF up to ~435 DPI, fully local |
 | 040 | [KidsAI](https://github.com/rockbenben/kids-ai) · [APK](https://github.com/rockbenben/365opensource/releases) | Mobile App | Voice chat for kids on native Android, a segmented ASR → LLM → TTS pipeline; on-device VAD plus semantic-completion judging waits until the child is done speaking — happy to wait under a second longer — and lets them interrupt mid-answer; offline recognition by default |
 | 041 | [rclone-deck](https://github.com/rockbenben/rclone-deck) · [Download](https://github.com/rockbenben/rclone-deck/releases) | Desktop Tool | A Windows desktop deck for rclone: pair a local folder with an R2 / S3 remote, review the diff before anything moves, and keep same-name-different-content files in their own column that says which side is newer |
@@ -67,6 +67,8 @@ All projects are fully open source and free for everyone to use.
 | 049 | [EventPrep](https://github.com/rockbenben/event-prep) · [Demo](https://event.newzone.top/) | Web Tool | Stop squinting at a long poster or an unreadable PDF agenda at the venue door: one card per session laid out by day, speaker bios and jargon that open in place, a route picked for your role with time clashes flagged, and a pre-event checklist you tick offline on your phone |
 | 050 | [If Lines](https://github.com/rockbenben/if-lines) · [Demo](https://if.newzone.top/) | Game | Learn from real life choices without stepping into the pitfalls yourself: step into 35 experience packs, 102 openings and 301 illustrated scenes across schooling, job hunting, cross-city commuting and family care; compare alternate paths, inspect source citations on the flow canvas, and download a full run log at the end — static web app, no sign-up |
 | 051 | [minday](https://github.com/rockbenben/minday) | Web Tool | Write one line; AI turns it into a task or a memory and resurfaces what you meant to revisit: no projects or tags to fill in, and rants are filed silently instead of forced into todos; morning and evening briefs on a schedule, complete / snooze / drop from the card with a 5-second undo; one self-hosted Docker container, everything in your own app.db, no relay server, no telemetry |
+| 052 | [RubricDesk](https://github.com/rockbenben/rubric-desk) | Desktop Tool | Save your criteria for support ticket triage or subtitle review as a template. Test a few examples, label and score a batch, then review the results and export them to Excel. |
+| 053 | [3D Photo Archive](https://github.com/rockbenben/3d-photo-archive) · [Download offline ZIP](https://github.com/rockbenben/3d-photo-archive/releases/latest/download/3d-photo-archive-offline.zip) | Web Tool | Add stories to objects in old photos and compare the sample living room across decades from the same viewpoint. Development of this offline prototype is paused. Importing a photo does not generate a 3D model. |
 
 ## Project Scope
 
@@ -78,31 +80,30 @@ SaaS requiring backend servers, Full applications requiring databases, Projects 
 
 ## How to Participate
 
-### Submit a Request (Free)
+### Submit for free
 
-👉 [Submit a Request](https://365.aishort.top/submit)
+Open the [request form](https://365.aishort.top/submit?lang=en) and choose **Submit for free**. Describe the tool you need and the problem it would solve, then select **Submit**. No account is required. Approved requests appear in the [project list](https://365.aishort.top/?lang=en).
 
-Anyone can submit a project idea, no login required. Whatever gets built is fully open source and free for everyone.
+### Sponsor
 
-### Sponsor for Priority
+Open the [sponsorship page](https://365.aishort.top/submit?mode=support&lang=en) and scan the payment code with WeChat. Give any amount. No request is required.
 
-Sponsoring moves your request to the front of the queue — tick the sponsor option on the [submission page](https://365.aishort.top/submit) for amounts and payment details. Payment goes through WeChat Pay; if that doesn't work for you, reach out to [@rockbenben](https://github.com/rockbenben).
+**Benefits for sponsorships of ¥100 or more**
 
-Sponsor benefits:
+- Your request gets priority development. Higher amounts get higher priority.
+- Join the sponsors’ WeChat group to discuss development directly with me.
+- Get credit in the project README.
+- Join the project’s GitHub contributor list. Eligible contributions appear on your profile’s contribution graph.
 
-- **Priority development** — higher amount = higher priority
-- **Sponsor group** — direct contact in the sponsors' WeChat group during the development window
-- **Project credit** — your name in the project README's sponsor section
-- **GitHub contribution** — added to the Contributors list, lighting up your GitHub contribution graph
+If you have a request, enter its **name** in the **payment note**, then complete the form and select **Submit**. Payment alone won’t submit your request.
 
-> Even if you're not a developer, you can leave your mark on GitHub by sponsoring open source projects.
+Save a screenshot of your payment. For ¥100 or more, scan the contact code to add me on WeChat with “365 sponsor” in the friend request. Send your payment screenshot and any request details so I can verify the payment and arrange your benefits.
+
+If you can’t use WeChat Pay, contact [@rockbenben](https://github.com/rockbenben).
 
 ### Development Rules
 
-- Each project is limited to **24 hours** of development time
-- Sponsored projects allow direct communication during the development window
-- After the window, projects enter community maintenance — PRs welcome
-- No long-term maintenance commitment, but code will be kept functional
+I deliver each project within **24 hours of starting development**. Review and queue time are separate. After delivery, I welcome community maintenance and pull requests. I aim to keep the code usable but cannot commit to long-term maintenance.
 
 ## Delivery Standards
 
