@@ -4,7 +4,7 @@
 
 > I use AI to turn community requests into free, open-source tools. My goal is to publish 300+ projects in a year.
 
-**[All 53 projects](#all-projects)** · [Latest releases](#latest-releases) · [How to participate](#how-to-participate)
+**[All 54 projects](#all-projects)** · [Latest releases](#latest-releases) · [How to participate](#how-to-participate)
 
 [Browse screenshots](https://365.aishort.top/?lang=en) · [Request a tool for free](https://365.aishort.top/submit?lang=en) · [Sponsor](https://365.aishort.top/sponsor?lang=en)
 
@@ -51,11 +51,11 @@ Download batches of files using your current browser session.
 
 ## Latest releases
 
+- 054 [SailPick](https://github.com/rockbenben/sailpick) · [Download for Windows x64](https://github.com/rockbenben/sailpick/releases/latest) Filter Amazon US listings by price, rating and review count, then compare up to four products side by side.
 - 053 [3D Photo Archive](https://github.com/rockbenben/3d-photo-archive) · [Download offline ZIP](https://github.com/rockbenben/3d-photo-archive/releases/latest/download/3d-photo-archive-offline.zip) Annotate old photos and compare a sample room across decades. This offline prototype is paused. Importing photos does not generate 3D models.
 - 052 [RubricDesk](https://github.com/rockbenben/rubric-desk) Score tickets or subtitles with a rubric, review results and export to Excel.
 - 051 [minday](https://github.com/rockbenben/minday) Turn notes into tasks and morning and evening briefings on your own server.
 - 050 [If Lines](https://github.com/rockbenben/if-lines) · [Demo](https://if.newzone.top/) Explore life choices and trace each decision back to its source.
-- 049 [EventPrep](https://github.com/rockbenben/event-prep) · [Demo](https://event.newzone.top/) Spot conference schedule conflicts and use an offline checklist.
 
 ## How to Participate
 
@@ -105,6 +105,7 @@ If you can’t use WeChat Pay, contact [@rockbenben](https://github.com/rockbenb
 
 ### Desktop apps
 
+- 054 [SailPick](https://github.com/rockbenben/sailpick) · [Download for Windows x64](https://github.com/rockbenben/sailpick/releases/latest) Filter Amazon US listings by price, rating and review count, then compare up to four products side by side.
 - 052 [RubricDesk](https://github.com/rockbenben/rubric-desk) Score tickets or subtitles with a rubric, review results and export to Excel.
 - 048 [StashBay](https://github.com/rockbenben/stashbay) · [Download](https://github.com/rockbenben/stashbay/releases) Collect files from several Windows folders, drag them together and undo moves.
 - 045 [Life Guide](https://github.com/rockbenben/life-guide) · [Download](https://github.com/rockbenben/life-guide/releases) · [Demo](https://life.newzone.top/) Follow daily checklists, instructions and reminders from a handbook.

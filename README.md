@@ -4,7 +4,7 @@
 
 > 我用 AI 把大家的需求做成免费开源的工具。目标是一年发布 300+ 个项目。
 
-**[全部 53 个项目](#全部项目)** · [最近发布](#最近发布) · [如何参与](#如何参与)
+**[全部 54 个项目](#全部项目)** · [最近发布](#最近发布) · [如何参与](#如何参与)
 
 [按截图浏览项目](https://365.aishort.top/) · [免费提交需求](https://365.aishort.top/submit) · [赞助](https://365.aishort.top/sponsor)
 
@@ -51,11 +51,11 @@
 
 ## 最近发布
 
+- 054 [SailPick 蓝帆选品](https://github.com/rockbenben/sailpick) · [下载 Windows x64 便携版](https://github.com/rockbenben/sailpick/releases/latest) 按价格、星级和评论数筛选亚马逊美国站商品，最多同时对比 4 款。
 - 053 [离线三维相册](https://github.com/rockbenben/3d-photo-archive) · [下载离线版](https://github.com/rockbenben/3d-photo-archive/releases/latest/download/3d-photo-archive-offline.zip) 给老照片里的物件写故事，切换年代对比示例客厅。离线原型已暂停开发，导入照片不会自动生成三维模型。
 - 052 [RubricDesk](https://github.com/rockbenben/rubric-desk) 用模板批量评审工单或字幕，逐项复核后导出 Excel。
 - 051 [minday](https://github.com/rockbenben/minday) 把随笔整理成待办和记忆，早晚生成简报，支持自托管。
 - 050 [人生 IF 线](https://github.com/rockbenben/if-lines) · [体验](https://if.newzone.top/) 尝试不同的人生选择，回看每一步的影响和出处。
-- 049 [EventPrep](https://github.com/rockbenben/event-prep) · [体验](https://event.newzone.top/) 按天查看会程、发现时间冲突，离线使用行前清单。
 
 ## 如何参与
 
@@ -103,6 +103,7 @@
 
 ### 桌面工具
 
+- 054 [SailPick 蓝帆选品](https://github.com/rockbenben/sailpick) · [下载 Windows x64 便携版](https://github.com/rockbenben/sailpick/releases/latest) 按价格、星级和评论数筛选亚马逊美国站商品，最多同时对比 4 款。
 - 052 [RubricDesk](https://github.com/rockbenben/rubric-desk) 用模板批量评审工单或字幕，逐项复核后导出 Excel。
 - 048 [StashBay](https://github.com/rockbenben/stashbay) · [下载](https://github.com/rockbenben/stashbay/releases) 在 Windows 上暂存多处文件，整批拖到目标窗口，支持撤销。
 - 045 [生活指南](https://github.com/rockbenben/life-guide) · [下载](https://github.com/rockbenben/life-guide/releases) · [体验](https://life.newzone.top/) 按天查看手册中的步骤、注意事项和定时提醒。
