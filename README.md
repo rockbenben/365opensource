@@ -98,6 +98,7 @@
 - 011 [Markbook](https://github.com/rockbenben/markbook) · [体验](https://markbook.newzone.top) 把本地 Markdown 和文本文件合成可搜索、可导出的书。
 - 009 [Soundlings](https://github.com/rockbenben/soundlings) · [体验](https://sound.newzone.top/) 让孩子听声音、猜声音，睡前可以设定时器。
 - 007 [JuFlow](https://github.com/rockbenben/juflow) 集中阅读雪球、集思录和微信公众号等平台的文章。
+- 006 [Chat Deck](https://github.com/rockbenben/chat-deck) 在本地统一调用 Claude、Gemini 等命令行助手。
 - 003 [Json2Card](https://github.com/rockbenben/json2card) 把 JSON 数据排成可分享的图片，支持网页、CLI 和 API。
 - 002 [Legend Talk](https://github.com/rockbenben/legend-talk) · [体验](https://talk.newzone.top/) 和历史人物单独对话，或邀请多人参加圆桌讨论。
 
@@ -133,7 +134,6 @@
 - 030 [html-shot](https://github.com/rockbenben/aishort-skills/tree/main/skills/html-shot) 把 HTML、网页和 SVG 渲染成截图、图标或分享卡片。
 - 029 [AI 求职助手](https://github.com/rockbenben/ai-job-search-cn) 在本地对比国内岗位匹配度，生成中文简历和投递话术。
 - 010 [Dedupe Novels](https://github.com/rockbenben/dedupe-novels) 识别同一本中文小说的不同版本，去重并保留较完整的一版。
-- 006 [Chat Deck](https://github.com/rockbenben/chat-deck) 在本地统一调用 Claude、Gemini 等命令行助手。
 - 004 [MDX CLI](https://github.com/rockbenben/mdx-cli) 在终端查询 MDX 词典，支持模糊搜索和多词典联查。
 
 ### 游戏
@@ -142,7 +142,6 @@
 - 050 [人生 IF 线](https://github.com/rockbenben/if-lines) · [体验](https://if.newzone.top/) 尝试不同的人生选择，回看每一步的影响和出处。
 - 034 [神仙打架](https://github.com/rockbenben/shenxian-fight) · [体验](https://fight.newzone.top/) 在手机横屏格斗游戏中选角色、连招闯关。
 - 025 [逐光 · 夸父逐日](https://github.com/rockbenben/kuafu) · [体验](https://kuafu.newzone.top/) 在剪影山川间奔跑，追逐太阳。
-- 021 [山河十四年](https://github.com/rockbenben/shanhe-14) · [体验](https://shanhe14.newzone.top/) 从亲历者的记载走进 1931 至 1945 年的历史。
 - 015 [千世书](https://github.com/rockbenben/thousand-lives) · [体验](https://lives.newzone.top) 选择剧本，在 AI 文字游戏中体验不同的人生。
 
 ### 移动端 App
@@ -157,6 +156,7 @@
 
 - 037 [SceneAnchor](https://github.com/rockbenben/scene-anchor) 在 OBS 32 中用文件夹、颜色和搜索管理场景。
 - 024 [安卓碎屏拯救](https://github.com/rockbenben/salvaging-cracked-android-screens) 将安卓画面限制在碎屏后仍可用的区域。
+- 021 [山河十四年](https://github.com/rockbenben/shanhe-14) · [体验](https://shanhe14.newzone.top/) 从亲历者的记载走进 1931 至 1945 年的历史。
 - 005 [Bring Obsidian to Front](https://github.com/rockbenben/bring-obsidian-to-front) · [插件页](https://community.obsidian.md/plugins/bring-to-front) 收到指定通知时将 Obsidian 窗口置顶，可设置免打扰时段。
 
 ## 关于计划

@@ -100,6 +100,7 @@ If you can’t use WeChat Pay, contact [@rockbenben](https://github.com/rockbenb
 - 011 [Markbook](https://github.com/rockbenben/markbook) · [Demo](https://markbook.newzone.top) Read, search and export local Markdown and text files as one book.
 - 009 [Soundlings](https://github.com/rockbenben/soundlings) · [Demo](https://sound.newzone.top/) Play sound guessing games with children or set a bedtime timer.
 - 007 [JuFlow](https://github.com/rockbenben/juflow) Follow posts from Xueqiu, Jisilu and WeChat in one feed.
+- 006 [Chat Deck](https://github.com/rockbenben/chat-deck) Use Claude, Gemini and other CLI assistants from one local chat window.
 - 003 [Json2Card](https://github.com/rockbenben/json2card) Turn JSON into shareable images in the browser, CLI or API.
 - 002 [Legend Talk](https://github.com/rockbenben/legend-talk) · [Demo](https://talk.newzone.top/) Chat with historical figures one on one or in a roundtable.
 
@@ -135,7 +136,6 @@ If you can’t use WeChat Pay, contact [@rockbenben](https://github.com/rockbenb
 - 030 [html-shot](https://github.com/rockbenben/aishort-skills/tree/main/skills/html-shot) Render HTML, web pages and SVGs as screenshots, icons or social cards.
 - 029 [AI Job Search (CN)](https://github.com/rockbenben/ai-job-search-cn) Compare jobs in China and draft Chinese résumés and outreach locally.
 - 010 [Dedupe Novels](https://github.com/rockbenben/dedupe-novels) Find duplicate Chinese novels across formats and keep the best copy.
-- 006 [Chat Deck](https://github.com/rockbenben/chat-deck) Use Claude, Gemini and other CLI assistants from one local chat window.
 - 004 [MDX CLI](https://github.com/rockbenben/mdx-cli) Search multiple MDX dictionaries from the terminal with fuzzy matching.
 
 ### Games
@@ -144,7 +144,6 @@ If you can’t use WeChat Pay, contact [@rockbenben](https://github.com/rockbenb
 - 050 [If Lines](https://github.com/rockbenben/if-lines) · [Demo](https://if.newzone.top/) Explore life choices and trace each decision back to its source.
 - 034 [Gods Brawl](https://github.com/rockbenben/shenxian-fight) · [Demo](https://fight.newzone.top/) Choose a fighter and chain moves through six mobile battles.
 - 025 [Kuafu](https://github.com/rockbenben/kuafu) · [Demo](https://kuafu.newzone.top/) Chase the sun across a landscape of silhouettes.
-- 021 [Shanhe: Fourteen Years](https://github.com/rockbenben/shanhe-14) · [Demo](https://shanhe14.newzone.top/) Explore events from 1931 to 1945 through first-hand accounts.
 - 015 [Thousand Lives](https://github.com/rockbenben/thousand-lives) · [Demo](https://lives.newzone.top) Explore alternate lives in an AI text simulation.
 
 ### Mobile apps
@@ -159,6 +158,7 @@ If you can’t use WeChat Pay, contact [@rockbenben](https://github.com/rockbenb
 
 - 037 [SceneAnchor](https://github.com/rockbenben/scene-anchor) Organize OBS 32 scenes with folders, color labels and search.
 - 024 [Salvaging Cracked Android Screens](https://github.com/rockbenben/salvaging-cracked-android-screens) Keep the Android display inside the working part of a cracked screen.
+- 021 [Shanhe: Fourteen Years](https://github.com/rockbenben/shanhe-14) · [Demo](https://shanhe14.newzone.top/) Explore events from 1931 to 1945 through first-hand accounts.
 - 005 [Bring Obsidian to Front](https://github.com/rockbenben/bring-obsidian-to-front) · [Plugin](https://community.obsidian.md/plugins/bring-to-front) Bring Obsidian to the front for selected notifications, with quiet hours.
 
 ## About the plan
